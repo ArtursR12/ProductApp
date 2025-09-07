@@ -1,0 +1,530 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\artur\\source\\repos\\ProductApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\settings\\vatsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\settings\\vatsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF1A9EF8-498C-4139-8FB0-8A4E162BC832}|WebApp.Tests\\WebApp.Tests.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp.tests\\priceservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF1A9EF8-498C-4139-8FB0-8A4E162BC832}|WebApp.Tests\\WebApp.Tests.csproj|solutionrelative:webapp.tests\\priceservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\services\\priceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\services\\priceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\services\\ipriceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\services\\ipriceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Migrations\\20250907145732_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApp\\Migrations\\20250907145732_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|c:\\users\\artur\\source\\repos\\productapp\\webapp\\models\\productaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{068D1E09-3AA1-42EA-A113-A8C2AF0D3CF4}|WebApp\\WebApp.csproj|solutionrelative:webapp\\models\\productaudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-07T17:19:46.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VatSettings.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Settings\\VatSettings.cs",
+              "RelativeDocumentMoniker": "WebApp\\Settings\\VatSettings.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Settings\\VatSettings.cs",
+              "RelativeToolTip": "WebApp\\Settings\\VatSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:05:36.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\appsettings.json",
+              "RelativeToolTip": "WebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T15:01:55.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:17:13.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:02:24.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Program.cs",
+              "RelativeToolTip": "WebApp\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:52:10.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PriceServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp.Tests\\PriceServiceTests.cs",
+              "RelativeDocumentMoniker": "WebApp.Tests\\PriceServiceTests.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp.Tests\\PriceServiceTests.cs",
+              "RelativeToolTip": "WebApp.Tests\\PriceServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:50:33.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:18:02.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T17:04:35.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:20:47.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:18:52.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:21:00.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:15:38.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:19:29.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:20:24.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:20:56.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T16:54:36.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\appsettings.Development.json",
+              "RelativeToolTip": "WebApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T16:54:43.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:54:09.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductVm.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\ViewModels\\ProductVm.cs",
+              "RelativeDocumentMoniker": "WebApp\\ViewModels\\ProductVm.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\ViewModels\\ProductVm.cs",
+              "RelativeToolTip": "WebApp\\ViewModels\\ProductVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:28:32.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApp\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApp\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:31:11.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:02:08.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WebApp",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\WebApp.csproj",
+              "RelativeDocumentMoniker": "WebApp\\WebApp.csproj",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\WebApp.csproj",
+              "RelativeToolTip": "WebApp\\WebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T14:50:41.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T15:20:58.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\AuditController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:39:51.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PriceService.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Services\\PriceService.cs",
+              "RelativeDocumentMoniker": "WebApp\\Services\\PriceService.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Services\\PriceService.cs",
+              "RelativeToolTip": "WebApp\\Services\\PriceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:00:00.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IPriceService.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Services\\IPriceService.cs",
+              "RelativeDocumentMoniker": "WebApp\\Services\\IPriceService.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Services\\IPriceService.cs",
+              "RelativeToolTip": "WebApp\\Services\\IPriceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:59:31.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250907145732_Init.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Migrations\\20250907145732_Init.cs",
+              "RelativeDocumentMoniker": "WebApp\\Migrations\\20250907145732_Init.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Migrations\\20250907145732_Init.cs",
+              "RelativeToolTip": "WebApp\\Migrations\\20250907145732_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:57:33.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductAudit.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Models\\ProductAudit.cs",
+              "RelativeDocumentMoniker": "WebApp\\Models\\ProductAudit.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Models\\ProductAudit.cs",
+              "RelativeToolTip": "WebApp\\Models\\ProductAudit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:53:50.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\artur\\source\\repos\\ProductApp\\WebApp\\Models\\Product.cs",
+              "RelativeToolTip": "WebApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:53:33.531Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

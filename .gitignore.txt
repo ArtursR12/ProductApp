@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+appsettings.Development.json
+*.secret.json
+app.db
+TestResults/
+wwwroot/lib/
+EOF
